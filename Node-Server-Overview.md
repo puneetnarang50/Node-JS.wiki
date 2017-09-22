@@ -14,8 +14,9 @@ http.createServer(function (req, res) {
 The code tells the computer to write "Hello World!" if anyone (e.g. a web browser) tries to access your computer on port 8080
 
 Note*: Node.js files must be initiated in the "Command Line Interface" program of your computer. like:
-Start your command line interface, write node myfirst.js and hit enter:
-Initiate "myfirst.js":
+Start your command line interface, write node myfirst.js and hit enter.
+
+Command Line Interface:
 Location Path Where file is saved>node myfirst.js
 
 Now, your computer works as a server!
